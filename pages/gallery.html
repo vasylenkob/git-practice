@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <title>Галерея — Трент Резнор</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-    <table width="100%" bgcolor="#f0f0f0" cellpadding="10">
+    <table class="nav-table">
         <tr>
-            <td align="center">
+            <td class="nav-container">
                 <a href="../index.html">Головна</a> | 
-                <b>Галерея</b> | 
+                <span class="nav-active">Галерея</span> | 
                 <a href="contact.html">Контакти</a>
             </td>
         </tr>
@@ -18,29 +19,29 @@
 
     <hr>
 
-    <h1 align="center">Фотогалерея</h1>
-    <p align="center">Кілька світлин з різних етапів кар'єри та життя Трента.</p>
+    <h1 class="gallery-title">Фотогалерея</h1>
+    <p class="gallery-subtitle">Кілька світлин з різних етапів кар'єри та життя Трента.</p>
 
-    <table align="center" border="1" cellpadding="15" cellspacing="0">
+    <table class="gallery-table">
         <tr>
-            <td align="center">
-                <img src="../photo/trent_studio.jpg" alt="Трент у студії" width="300"><br>
+            <td class="gallery-cell">
+                <img src="../photo/trent_studio.jpg" alt="Трент у студії" class="gallery-img-thumb"><br>
                 <p>Трент Резнор у процесі запису в студії</p>
             </td>
-            <td align="center">
-                <img src="../photo/trent_oscar.jpg" alt="Трент з Оскаром" width="300"><br>
+            <td class="gallery-cell">
+                <img src="../photo/trent_oscar.jpg" alt="Трент з Оскаром" class="gallery-img-thumb"><br>
                 <p>Вручення премії «Оскар» за найкращий саундтрек</p>
             </td>
         </tr>
         <tr>
-            <td align="center" colspan="2">
-                <img src="../photo/trent_live.jpg" alt="Nine Inch Nails Live" width="630"><br>
+            <td class="gallery-cell" colspan="2">
+                <img src="../photo/trent_live.jpg" alt="Nine Inch Nails Live" class="gallery-img-full"><br>
                 <p>Виступ Nine Inch Nails на живому концерті</p>
             </td>
         </tr>
     </table>
 
-    <p align="center">
+    <p class="back-link">
         <a href="../index.html">Повернутися на головну</a>
     </p>
 

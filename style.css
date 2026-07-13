@@ -1,0 +1,142 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.6;
+    color: #dddddd;
+    background-color: #121212;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+a {
+    color: #00ff66;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ff3366;
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #333333;
+    margin: 20px 0;
+}
+
+.nav-table {
+    width: 100%;
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #ff3366;
+}
+
+.nav-container {
+    text-align: center;
+    padding: 15px;
+    color: #888888;
+}
+
+.nav-active {
+    font-weight: bold;
+    color: #ff3366;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#main-container {
+    width: 800px;
+    margin: 30px auto;
+}
+
+.profile-sidebar {
+    width: 300px;
+    vertical-align: top;
+    text-align: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 4px;
+}
+
+.profile-photo {
+    width: 250px;
+    border: 2px solid #333333;
+    filter: grayscale(40%);
+    transition: filter 0.3s ease;
+}
+
+.profile-photo:hover {
+    filter: grayscale(0%);
+}
+
+.profile-content {
+    width: 500px;
+    vertical-align: top;
+    padding: 0 20px 20px 40px;
+}
+
+blockquote {
+    font-style: italic;
+    border-left: 3px solid #ff3366;
+    background-color: #1a1a1a;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+#contact-container {
+    width: 600px;
+    margin: 30px auto;
+    background-color: #1a1a1a;
+    border-radius: 4px;
+}
+
+.contact-cell {
+    padding: 30px;
+}
+
+.gallery-title {
+    text-align: center;
+    color: #ff3366;
+}
+
+.gallery-subtitle {
+    text-align: center;
+    color: #888888;
+}
+
+.gallery-table {
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.gallery-cell {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #333333;
+    background-color: #1a1a1a;
+}
+
+.gallery-cell p {
+    color: #888888;
+    font-size: 0.9em;
+}
+
+.gallery-img-thumb {
+    width: 300px;
+    border: 1px solid #333333;
+}
+
+.gallery-img-full {
+    width: 630px;
+    border: 1px solid #333333;
+}
